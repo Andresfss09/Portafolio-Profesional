@@ -3,32 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Andrés Sarria · Full Stack Engineer & Cybersecurity</title>
-    <meta name="description" content="Portafolio de Andrés Sarria — Ingeniero de Sistemas Full Stack especializado en Ciberseguridad, desarrollo moderno y arquitecturas escalables.">
+    <title>Andrés Sarria · Full Stack Developer</title>
+    <meta name="description" content="Portafolio de Andrés Sarria — Ingeniero de Sistemas Full Stack especializado en desarrollo web moderno, arquitecturas escalables y bases de datos.">
     <meta name="theme-color" content="#0d0d14">
 
-    <!-- Fonts: Bebas Neue (display) + DM Mono (code) + Instrument Serif (body accent) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,400&family=Instrument+Serif:ital@0;1&family=Sora:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
-    <!-- Three.js -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-    <!-- GSAP -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-    <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<!-- ═══════════════════════════════════════════ CURSOR -->
 <div id="cursor-outer"></div>
 <div id="cursor-inner"></div>
 <div id="cursor-text"></div>
 
-<!-- ═══════════════════════════════════════════ LOADER -->
 <div id="loader">
     <canvas id="loader-canvas"></canvas>
     <div class="loader-content">
@@ -46,38 +40,30 @@
     </div>
 </div>
 
-<!-- ═══════════════════════════════════════════ NOISE OVERLAY -->
 <div id="noise"></div>
 
-<!-- ═══════════════════════════════════════════ NAV -->
 <nav id="nav">
     <div class="nav-inner">
         <a href="#hero" class="nav-logo" data-cursor="Logo">
             <span class="logo-bracket">[</span><span class="logo-text">AS</span><span class="logo-bracket">]</span>
             <span class="logo-dot"></span>
         </a>
-
         <div class="nav-links" id="nav-links">
             <a href="#about" class="nav-link" data-index="01">Sobre mí</a>
             <a href="#skills" class="nav-link" data-index="02">Skills</a>
             <a href="#projects" class="nav-link" data-index="03">Proyectos</a>
             <a href="#contact" class="nav-link" data-index="04">Contacto</a>
         </div>
-
         <div class="nav-cta">
             <a href="#contact" class="btn-nav">Contratarme</a>
         </div>
-
         <button id="menu-toggle" aria-label="Menu">
             <span></span><span></span><span></span>
         </button>
     </div>
-
-    <!-- Scanline nav indicator -->
     <div class="nav-progress" id="nav-progress"></div>
 </nav>
 
-<!-- ═══════════════════════════════════════════ MOBILE MENU -->
 <div id="mobile-menu">
     <a href="#about" class="m-link">01 — Sobre mí</a>
     <a href="#skills" class="m-link">02 — Skills</a>
@@ -85,22 +71,17 @@
     <a href="#contact" class="m-link">04 — Contacto</a>
 </div>
 
-<!-- ═══════════════════════════════════════════ HERO -->
+<!-- HERO -->
 <section id="hero">
     <canvas id="hero-canvas"></canvas>
-
-    <!-- Grid overlay -->
     <div class="hero-grid"></div>
-
-    <!-- Vignette -->
     <div class="hero-vignette"></div>
 
     <div class="hero-inner">
-        <!-- Left column -->
         <div class="hero-content">
             <div class="hero-badge" data-reveal>
                 <span class="badge-dot"></span>
-                <span class="badge-text font-mono">$ disponible para proyectos</span>
+                <span class="badge-text font-mono">$ full stack developer · disponible</span>
             </div>
 
             <h1 class="hero-title" data-reveal>
@@ -109,15 +90,15 @@
             </h1>
 
             <div class="hero-roles" data-reveal>
-                <span class="role-static">Full Stack Engineer</span>
+                <span class="role-static">Full Stack Developer</span>
                 <span class="role-divider">/</span>
                 <span class="role-dynamic" id="role-dynamic"></span>
             </div>
 
             <p class="hero-desc" data-reveal>
-                Construyo sistemas robustos, seguros y escalables. Apasionado por la intersección entre 
-                <em>ciberseguridad ofensiva</em> y <em>desarrollo moderno</em>.
-                9° semestre de Ingeniería de Sistemas.
+                Construyo aplicaciones web completas, desde interfaces fluidas hasta
+                arquitecturas de backend sólidas y bases de datos optimizadas.
+                <em>Full Stack Developer</em> en 9° semestre de Ingeniería de Sistemas.
             </p>
 
             <div class="hero-actions" data-reveal>
@@ -138,14 +119,13 @@
                 <a href="https://linkedin.com/in/andres-sarria" target="_blank" class="social-btn" data-cursor="LinkedIn">
                     <i class="fab fa-linkedin-in"></i>
                 </a>
-                <a href="mailto:andres.sarria04@usc.edu.co" class="social-btn" data-cursor="Email">
+                <a href="mailto:andressarriasabogal@gmail.com" class="social-btn" data-cursor="Email">
                     <i class="fas fa-envelope"></i>
                 </a>
                 <div class="social-line"></div>
             </div>
         </div>
 
-        <!-- Right column: Terminal card -->
         <div class="hero-terminal" data-reveal>
             <div class="terminal-header">
                 <div class="terminal-dots">
@@ -156,19 +136,15 @@
                 <span class="terminal-title font-mono">andres@portfolio:~</span>
                 <span class="terminal-badge">LIVE</span>
             </div>
-            <div class="terminal-body" id="terminal-body">
-                <!-- JS will fill this -->
-            </div>
+            <div class="terminal-body" id="terminal-body"></div>
         </div>
     </div>
 
-    <!-- Scroll cue -->
     <div class="scroll-cue">
         <div class="scroll-line"></div>
         <span class="scroll-label font-mono">scroll</span>
     </div>
 
-    <!-- Stats strip -->
     <div class="stats-strip" data-reveal>
         <div class="stat-item">
             <span class="stat-num" data-count="3">0</span>
@@ -183,7 +159,7 @@
         </div>
         <div class="stat-divider"></div>
         <div class="stat-item">
-            <span class="stat-num" data-count="8">0</span>
+            <span class="stat-num" data-count="10">0</span>
             <span class="stat-unit">+</span>
             <span class="stat-label">tecnologías dominadas</span>
         </div>
@@ -196,7 +172,7 @@
     </div>
 </section>
 
-<!-- ═══════════════════════════════════════════ ABOUT -->
+<!-- ABOUT -->
 <section id="about">
     <div class="section-label" data-reveal>
         <span class="font-mono">01</span>
@@ -205,7 +181,6 @@
     </div>
 
     <div class="about-grid">
-        <!-- Photo column -->
         <div class="about-photo-wrap" data-reveal>
             <div class="photo-frame">
                 <img src="assets/img/fotohdv.png" alt="Andrés Sarria" class="about-photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
@@ -213,71 +188,67 @@
                     <span class="font-bebas" style="font-size:5rem;color:var(--accent)">AS</span>
                 </div>
                 <div class="photo-overlay"></div>
-                <!-- Corner accents -->
                 <div class="corner corner-tl"></div>
                 <div class="corner corner-tr"></div>
                 <div class="corner corner-bl"></div>
                 <div class="corner corner-br"></div>
             </div>
-
-            <!-- Experience badge -->
             <div class="exp-badge" data-reveal>
                 <span class="exp-num font-bebas">9°</span>
                 <span class="exp-text">Semestre<br>Ing. Sistemas</span>
             </div>
         </div>
 
-        <!-- Text column -->
         <div class="about-text" data-reveal>
             <h2 class="section-title">
-                Forjando el futuro<br>
-                <em class="title-italic">digital con código.</em>
+                Construyendo el web<br>
+                <em class="title-italic">de principio a fin.</em>
             </h2>
 
             <div class="about-body">
                 <p>
-                    Soy <strong>Andrés Sarria</strong>, un ingeniero de sistemas full stack con profunda 
-                    pasión por la <strong>ciberseguridad ofensiva y defensiva</strong>. Mi enfoque une 
-                    el desarrollo de software moderno con la mentalidad del hacker ético.
+                    Soy <strong>Andrés Sarria</strong>, desarrollador Full Stack con dominio
+                    sólido en <strong>frontend, backend y bases de datos</strong>. Me apasiona
+                    crear productos digitales completos, funcionales y con gran experiencia de usuario.
                 </p>
                 <p>
-                    Construyo desde APIs RESTful hasta interfaces complejas, siempre priorizando 
-                    rendimiento, seguridad y experiencia de usuario. Creo que el mejor código es 
-                    aquel que nadie puede vulnerar.
+                    Trabajo con múltiples tecnologías modernas y me adapto rápido a nuevos stacks.
+                    También tengo conocimientos en ciberseguridad que me permiten escribir código
+                    más robusto y consciente de las vulnerabilidades comunes.
                 </p>
             </div>
 
             <div class="about-tags">
-                <span class="tag">Penetration Testing</span>
-                <span class="tag">Secure Development</span>
-                <span class="tag">Red Team</span>
-                <span class="tag">Blue Team</span>
-                <span class="tag">OSINT</span>
-                <span class="tag">Network Security</span>
-                <span class="tag">Malware Analysis</span>
-                <span class="tag">Cloud Security</span>
+                <span class="tag">Frontend Development</span>
+                <span class="tag">Backend Development</span>
+                <span class="tag">REST APIs</span>
+                <span class="tag">Bases de Datos</span>
+                <span class="tag">UI / UX</span>
+                <span class="tag">Responsive Design</span>
+                <span class="tag">Web Security</span>
+                <span class="tag">Clean Code</span>
             </div>
 
             <div class="about-certs">
                 <div class="cert-item">
-                    <i class="fas fa-user-secret"></i>
+                    <i class="fas fa-laptop-code"></i>
                     <div>
-                        <strong>Ethical Hacking</strong>
-                        <span>Seguridad ofensiva avanzada</span>
+                        <strong>Full Stack Development</strong>
+                        <span>Frontend, Backend & Bases de datos</span>
                     </div>
                 </div>
                 <div class="cert-item">
-                    <i class="fas fa-network-wired"></i>
+                    <i class="fas fa-paint-brush"></i>
                     <div>
-                        <strong>Network Security</strong>
-                        <span>Análisis y protección de redes</span>
+                        <strong>UI / UX & Diseño Web</strong>
+                        <span>Interfaces modernas y responsivas</span>
                     </div>
                 </div>
                 <div class="cert-item">
-                    <i class="fas fa-code-branch"></i>
+                    <i class="fas fa-shield-alt"></i>
                     <div>
-                        <strong>Secure Coding</strong>
-                        <span>OWASP & mejores prácticas</span>
+                        <strong>Web Security</strong>
+                        <span>Buenas prácticas OWASP</span>
                     </div>
                 </div>
             </div>
@@ -285,7 +256,7 @@
     </div>
 </section>
 
-<!-- ═══════════════════════════════════════════ SKILLS -->
+<!-- SKILLS -->
 <section id="skills">
     <div class="section-label" data-reveal>
         <span class="font-mono">02</span>
@@ -295,16 +266,15 @@
 
     <div class="skills-header" data-reveal>
         <h2 class="section-title">
-            Herramientas que<br>
-            <em class="title-italic">definen mi trabajo.</em>
+            Stack que domino<br>
+            <em class="title-italic">de arriba a abajo.</em>
         </h2>
     </div>
 
-    <!-- Skill categories -->
     <div class="skills-tabs" data-reveal>
         <button class="skill-tab active" data-tab="frontend">Frontend</button>
         <button class="skill-tab" data-tab="backend">Backend</button>
-        <button class="skill-tab" data-tab="security">Seguridad</button>
+        <button class="skill-tab" data-tab="security">Diseño & UI</button>
         <button class="skill-tab" data-tab="tools">Herramientas</button>
     </div>
 
@@ -385,45 +355,45 @@
             </div>
         </div>
 
-        <!-- Security -->
+        <!-- Diseño & UI -->
         <div class="skills-panel" id="tab-security">
             <div class="skill-cards">
                 <div class="skill-card" data-level="85">
-                    <div class="skill-icon"><i class="fas fa-shield-alt"></i></div>
+                    <div class="skill-icon"><i class="fas fa-pencil-ruler"></i></div>
                     <div class="skill-info">
-                        <span class="skill-name">Ethical Hacking</span>
+                        <span class="skill-name">UI / UX Design</span>
                         <div class="skill-bar"><div class="skill-fill" data-w="85"></div></div>
                     </div>
                     <span class="skill-pct">85%</span>
                 </div>
                 <div class="skill-card" data-level="80">
-                    <div class="skill-icon"><i class="fas fa-bug"></i></div>
+                    <div class="skill-icon"><i class="fab fa-figma"></i></div>
                     <div class="skill-info">
-                        <span class="skill-name">Vulnerability Assessment</span>
+                        <span class="skill-name">Figma / Prototipado</span>
                         <div class="skill-bar"><div class="skill-fill" data-w="80"></div></div>
                     </div>
                     <span class="skill-pct">80%</span>
                 </div>
                 <div class="skill-card" data-level="75">
-                    <div class="skill-icon"><i class="fas fa-network-wired"></i></div>
+                    <div class="skill-icon"><i class="fas fa-mobile-alt"></i></div>
                     <div class="skill-info">
-                        <span class="skill-name">Network Security</span>
+                        <span class="skill-name">Responsive Design</span>
                         <div class="skill-bar"><div class="skill-fill" data-w="75"></div></div>
                     </div>
                     <span class="skill-pct">75%</span>
                 </div>
-                <div class="skill-card" data-level="70">
-                    <div class="skill-icon"><i class="fas fa-virus"></i></div>
+                <div class="skill-card" data-level="65">
+                    <div class="skill-icon"><i class="fas fa-shield-alt"></i></div>
                     <div class="skill-info">
-                        <span class="skill-name">Malware Analysis</span>
-                        <div class="skill-bar"><div class="skill-fill" data-w="70"></div></div>
+                        <span class="skill-name">Web Security (OWASP)</span>
+                        <div class="skill-bar"><div class="skill-fill" data-w="65"></div></div>
                     </div>
-                    <span class="skill-pct">70%</span>
+                    <span class="skill-pct">65%</span>
                 </div>
             </div>
         </div>
 
-        <!-- Tools -->
+        <!-- Herramientas -->
         <div class="skills-panel" id="tab-tools">
             <div class="skill-cards">
                 <div class="skill-card" data-level="85">
@@ -462,7 +432,6 @@
         </div>
     </div>
 
-    <!-- Tool logos marquee -->
     <div class="marquee-wrap" data-reveal>
         <div class="marquee-track">
             <div class="marquee-item"><i class="fab fa-python"></i> Python</div>
@@ -471,26 +440,25 @@
             <div class="marquee-item"><i class="fab fa-react"></i> React</div>
             <div class="marquee-item"><i class="fas fa-database"></i> PostgreSQL</div>
             <div class="marquee-item"><i class="fab fa-docker"></i> Docker</div>
-            <div class="marquee-item"><i class="fas fa-shield-alt"></i> Kali Linux</div>
-            <div class="marquee-item"><i class="fas fa-network-wired"></i> Nmap</div>
+            <div class="marquee-item"><i class="fab fa-figma"></i> Figma</div>
+            <div class="marquee-item"><i class="fas fa-database"></i> MongoDB</div>
             <div class="marquee-item"><i class="fab fa-git-alt"></i> Git</div>
             <div class="marquee-item"><i class="fab fa-linux"></i> Linux</div>
-            <!-- Repeat -->
             <div class="marquee-item"><i class="fab fa-python"></i> Python</div>
             <div class="marquee-item"><i class="fab fa-java"></i> Java</div>
             <div class="marquee-item"><i class="fab fa-js"></i> JavaScript</div>
             <div class="marquee-item"><i class="fab fa-react"></i> React</div>
             <div class="marquee-item"><i class="fas fa-database"></i> PostgreSQL</div>
             <div class="marquee-item"><i class="fab fa-docker"></i> Docker</div>
-            <div class="marquee-item"><i class="fas fa-shield-alt"></i> Kali Linux</div>
-            <div class="marquee-item"><i class="fas fa-network-wired"></i> Nmap</div>
+            <div class="marquee-item"><i class="fab fa-figma"></i> Figma</div>
+            <div class="marquee-item"><i class="fas fa-database"></i> MongoDB</div>
             <div class="marquee-item"><i class="fab fa-git-alt"></i> Git</div>
             <div class="marquee-item"><i class="fab fa-linux"></i> Linux</div>
         </div>
     </div>
 </section>
 
-<!-- ═══════════════════════════════════════════ PROJECTS -->
+<!-- PROJECTS -->
 <section id="projects">
     <div class="section-label" data-reveal>
         <span class="font-mono">03</span>
@@ -509,7 +477,6 @@
     </div>
 
     <div id="repos-grid" class="repos-grid">
-        <!-- Dynamic GitHub repos loaded here -->
         <div class="repos-loading">
             <div class="loading-spinner"></div>
             <span class="font-mono">Cargando repositorios...</span>
@@ -517,7 +484,7 @@
     </div>
 </section>
 
-<!-- ═══════════════════════════════════════════ CONTACT -->
+<!-- CONTACT -->
 <section id="contact">
     <div class="section-label" data-reveal>
         <span class="font-mono">04</span>
@@ -532,16 +499,16 @@
                 <em class="title-italic">increíble juntos.</em>
             </h2>
             <p class="contact-desc">
-                ¿Tienes un proyecto, una oportunidad laboral o simplemente quieres 
+                ¿Tienes un proyecto, una oportunidad laboral o simplemente quieres
                 hablar sobre tecnología? Mi inbox siempre está abierto.
             </p>
 
             <div class="contact-channels">
-                <a href="mailto:andres.sarria04@usc.edu.co" class="channel-item" data-cursor="Email">
+                <a href="mailto:andressarriasabogal@gmail.com" class="channel-item" data-cursor="Email">
                     <div class="channel-icon"><i class="fas fa-envelope"></i></div>
                     <div class="channel-info">
                         <span class="channel-label font-mono">email</span>
-                        <span class="channel-value">andres.sarria04@usc.edu.co</span>
+                        <span class="channel-value">andressarriasabogal@gmail.com</span>
                     </div>
                     <i class="fas fa-arrow-right channel-arrow"></i>
                 </a>
@@ -564,7 +531,6 @@
             </div>
         </div>
 
-        <!-- Contact form -->
         <div class="contact-form-wrap" data-reveal>
             <form id="contact-form" class="contact-form" novalidate>
                 <div class="form-row">
@@ -594,22 +560,23 @@
     </div>
 </section>
 
-<!-- ═══════════════════════════════════════════ FOOTER -->
+<!-- FOOTER -->
 <footer id="footer">
     <div class="footer-inner">
         <div class="footer-brand">
             <span class="logo-bracket">[</span><span class="logo-text">AS</span><span class="logo-bracket">]</span>
         </div>
-        <p class="footer-copy font-mono">© 2025 Andrés Sarria. Diseñado y construido con <span class="accent">♥</span> en Colombia.</p>
+        <p class="footer-copy font-mono">© 2026 Andrés Sarria. Diseñado y construido con <span class="accent">♥</span> en Colombia.</p>
         <div class="footer-socials">
             <a href="https://github.com/Andresfss09" target="_blank"><i class="fab fa-github"></i></a>
             <a href="https://linkedin.com/in/andres-sarria" target="_blank"><i class="fab fa-linkedin-in"></i></a>
-            <a href="mailto:andres.sarria04@usc.edu.co"><i class="fas fa-envelope"></i></a>
+            <a href="mailto:andressarriasabogal@gmail.com"><i class="fas fa-envelope"></i></a>
         </div>
     </div>
     <div class="footer-line"></div>
 </footer>
 
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 <script src="script.js"></script>
 <script src="github.js"></script>
 </body>
